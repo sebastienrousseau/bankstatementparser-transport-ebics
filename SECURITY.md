@@ -14,7 +14,7 @@ branches.
 If you discover a security vulnerability in
 `bankstatementparser-transport-ebics`, report it privately: open a
 [private security advisory](https://github.com/sebastienrousseau/bankstatementparser-transport-ebics/security/advisories/new)
-on GitHub or email **<sebastian.rousseau@gmail.com>**. Do not open a
+on GitHub. Do not open a
 public issue.
 
 Please include a description, steps to reproduce (a minimal request or
