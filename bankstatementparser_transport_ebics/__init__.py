@@ -15,7 +15,7 @@ from .client import (
     fetch_statement,
 )
 
-__version__ = "0.0.37"
+__version__ = "0.0.38"
 __all__ = [
     "EbicsClient",
     "EbicsConfig",
