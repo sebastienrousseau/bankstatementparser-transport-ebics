@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "bankstatementparser-transport-ebics"
-version = "0.0.37"
+version = "0.0.38"
 description = "EBICS 3.0 / 2.5 request builder and statement payload parser for bankstatementparser."
 authors = ["Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"]
 license = "Apache-2.0 OR MIT"
@@ -75,7 +75,7 @@ extend-exclude = [
     "tmp_env",
     ".venv",
     ".eggs",
-    "tests/test_suite_conformance.py",
+    "tests/test_suite_conformance*.py",
 ]
 
 [tool.ruff.lint]
